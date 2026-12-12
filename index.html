@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FlowFormer · The reformer behind the Flowhouse Method</title>
+<meta name="description" content="The FlowFormer is our custom reformer, developed specifically for the way we teach at Flowhouse. Join the list to hear first when ordering opens.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+
+<div class="note">Ordering opens soon. <a href="#reserve">Join the list</a> to hear first.</div>
+
+<header class="hdr" id="top">
+  <a class="brand" href="#top" aria-label="FlowFormer home">FlowFormer<span>by flowhouse.</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#machine">The machine</a>
+    <a href="#customize">Customize</a>
+    <a href="#studios">For studios</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn--sm" href="#reserve">Join the list</a>
+  <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<div class="drawer" hidden>
+  <a href="#machine">The machine</a><a href="#customize">Customize</a><a href="#studios">For studios</a><a href="#faq">FAQ</a><a href="#reserve" class="btn">Join the list</a>
+</div>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <img class="hero__img" src="img/hero.jpg" alt="A woman in a deep lunge on a FlowFormer" fetchpriority="high">
+  <div class="hero__copy">
+    <p class="eyebrow eyebrow--light">The reformer behind the Flowhouse Method</p>
+    <h1>Meet the <em>FlowFormer.</em></h1>
+    <p class="hero__lede">Our custom reformer, developed specifically for the way we teach. Now coming to your studio and your home.</p>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="#reserve">Join the list</a>
+      <a class="link link--light" href="#studios">Studio orders</a>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Matte black frame</span><i>·</i><span>flowhouse wordmark on the rail</span><i>·</i><span>Overhead cable straps</span><i>·</i><span>Front and back platforms</span><i>·</i><span>Taught every day in Rehoboth Beach</span><i>·</i>
+    <span>Matte black frame</span><i>·</i><span>flowhouse wordmark on the rail</span><i>·</i><span>Overhead cable straps</span><i>·</i><span>Front and back platforms</span><i>·</i><span>Taught every day in Rehoboth Beach</span><i>·</i>
+  </div>
+</div>
+
+<!-- BUY BOX -->
+<section class="buy wrap" id="reserve">
+  <div class="buy__media">
+    <img src="img/product.jpg" alt="The FlowFormer reformer from the side, matte black with the flowhouse wordmark">
+  </div>
+  <div class="buy__box">
+    <p class="eyebrow">FlowFormer · 001</p>
+    <h2>The FlowFormer.</h2>
+    <p class="buy__price">Pricing announced when ordering opens</p>
+    <p class="buy__lede">The same machine every flowformer class is taught on. Lunge, plank, kneel and sit, with springs and straps built for slow, controlled work under tension.</p>
+
+    <fieldset class="opt">
+      <legend>Finish</legend>
+      <div class="swatches">
+        <label class="sw"><input type="radio" name="finish" value="Matte black" checked><span class="sw__dot" style="--c:#1c1915"></span><span>Matte black</span></label>
+        <span class="sw sw--soon"><span class="sw__dot sw__dot--empty"></span><span>More finishes soon</span></span>
+      </div>
+    </fieldset>
+
+    <fieldset class="opt">
+      <legend>I'm buying for</legend>
+      <div class="seg" role="radiogroup">
+        <label><input type="radio" name="for" value="Home" checked><span>My home</span></label>
+        <label><input type="radio" name="for" value="Studio"><span>My studio</span></label>
+      </div>
+    </fieldset>
+
+    <div class="qty" data-studio-only hidden>
+      <label for="qty">How many machines?</label>
+      <div class="qty__ctl"><button type="button" data-q="-1" aria-label="Fewer">−</button><input id="qty" type="number" min="1" value="4" inputmode="numeric"><button type="button" data-q="1" aria-label="More">+</button></div>
+    </div>
+
+    <form class="list" novalidate>
+      <label class="sr" for="email">Email</label>
+      <input id="email" type="email" placeholder="Your email" required>
+      <button class="btn" type="submit">Join the list</button>
+    </form>
+    <p class="list__msg" role="status" aria-live="polite"></p>
+    <ul class="buy__notes">
+      <li>You'll hear first when ordering opens.</li>
+      <li>Shipping and delivery details are shared before launch.</li>
+      <li>Training to teach it lives at <a href="https://flowhouseeducation.com" target="_blank" rel="noopener">flowhouseeducation.com</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- HOTSPOTS -->
+<section class="tour" id="machine">
+  <div class="wrap tour__head">
+    <p class="eyebrow eyebrow--light">The machine</p>
+    <h2>Every part has <em>a job.</em></h2>
+    <p class="tour__sub">Tap a point to see what it does in class.</p>
+  </div>
+  <div class="wrap">
+    <div class="tour__stage">
+      <img src="img/machine-dark.jpg" alt="The FlowFormer in a studio with wood slat walls">
+      <button class="hs is-on" style="--x:12%;--y:50%" data-i="0" aria-label="Front platform"><span>1</span></button>
+      <button class="hs" style="--x:57%;--y:50%" data-i="1" aria-label="Carriage"><span>2</span></button>
+      <button class="hs" style="--x:36%;--y:60%" data-i="2" aria-label="Springs"><span>3</span></button>
+      <button class="hs" style="--x:67%;--y:66%" data-i="3" aria-label="Wordmark rail"><span>4</span></button>
+      <button class="hs" style="--x:87%;--y:27%" data-i="4" aria-label="Overhead cable straps"><span>5</span></button>
+      <button class="hs" style="--x:90%;--y:53%" data-i="5" aria-label="Back platform"><span>6</span></button>
+    </div>
+    <div class="tour__panel" aria-live="polite">
+      <p class="tour__n">01</p>
+      <h3 class="tour__t">Front platform</h3>
+      <p class="tour__d">A fixed, steady place to step, kneel and plank, so the moving carriage has something to work against.</p>
+      <div class="tour__dots" role="tablist"></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORLD -->
+<section class="world wrap">
+  <div class="world__copy">
+    <p class="eyebrow">Built around the method</p>
+    <h2>Made for the way <em>we teach.</em></h2>
+    <p>The FlowFormer is the foundation of the Flowhouse Method. Every rep is slow and deliberate, and the machine is set up for that: long-lever upper-body work on the cables, deep lunges across the platforms, and springs that keep you honest.</p>
+    <p class="world__pull">More springs aren't always harder. A lighter load often asks more of your core.</p>
+  </div>
+  <figure class="world__a"><img src="img/teaser.jpg" alt="A member in a teaser on the FlowFormer, holding the cable straps"></figure>
+  <figure class="world__b"><img src="img/class-row.jpg" alt="Members seated on FlowFormers before class"></figure>
+  <figure class="world__c"><img src="img/rower.jpg" alt="A member in a seated row on the FlowFormer"></figure>
+</section>
+
+<!-- CUSTOMIZE -->
+<section class="cust" id="customize">
+  <div class="wrap cust__grid">
+    <figure class="cust__img"><img src="img/machine-portrait.jpg" alt="The FlowFormer carriage and platform up close"></figure>
+    <div class="cust__copy">
+      <p class="eyebrow">Customize · in the works</p>
+      <h2>Make it <em>yours.</em> Soon.</h2>
+      <p>We're starting with one FlowFormer, done right. More ways to make it your own are on the way. Tell us what you'd want and it shapes what comes next.</p>
+      <div class="vote" role="group" aria-label="What would you customize?">
+        <button type="button" aria-pressed="false">Frame finish</button>
+        <button type="button" aria-pressed="false">Upholstery color</button>
+        <button type="button" aria-pressed="false">Your studio's name on the rail</button>
+        <button type="button" aria-pressed="false">Accessories</button>
+      </div>
+      <p class="vote__msg" aria-live="polite">Pick as many as you like.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STUDIOS -->
+<section class="studios" id="studios">
+  <img class="studios__img" src="img/studio-plank.jpg" alt="A woman in a plank on the FlowFormer">
+  <div class="studios__card">
+    <p class="eyebrow">For studios</p>
+    <h2>Outfitting a <em>room?</em></h2>
+    <p>If you're opening a studio or adding a reformer room, we'll talk you through it directly, from how many machines fit your space to training your instructors on them.</p>
+    <div class="studios__ctas">
+      <a class="btn" href="#reserve" data-studio>Start a studio order</a>
+      <a class="link" href="https://flowhouseeducation.com" target="_blank" rel="noopener">Instructor training ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq wrap" id="faq">
+  <h2>Questions.</h2>
+  <div class="faq__list">
+    <details><summary>When can I order?</summary><p>Soon. Join the list and you'll be the first to know when ordering opens.</p></details>
+    <details><summary>How much is it?</summary><p>We'll share pricing when ordering opens, for single machines and studio orders.</p></details>
+    <details><summary>Does it ship to me?</summary><p>Shipping and delivery details will be shared before launch. If you're on the list, you'll get them first.</p></details>
+    <details><summary>Can I put one in my home?</summary><p>Yes. Choose "My home" when you join the list and we'll send home-specific details when they're ready.</p></details>
+    <details><summary>Do I need training to teach on it?</summary><p>If you're teaching classes on it, we'd love to have you in a flowformer training. Everything lives at <a href="https://flowhouseeducation.com" target="_blank" rel="noopener">flowhouseeducation.com</a>.</p></details>
+    <details><summary>Can I try one first?</summary><p>Come take a class at Flowhouse in Rehoboth Beach. Every flowformer class is taught on it.</p></details>
+  </div>
+</section>
+
+<!-- CLOSER -->
+<section class="closer">
+  <figure class="closer__img"><img src="img/detail.jpg" alt="Members on FlowFormers with their feet in the straps"></figure>
+  <div class="closer__copy">
+    <p class="closer__word">FlowFormer</p>
+    <p>One machine, taught the Flowhouse way.</p>
+    <a class="btn btn--light" href="#reserve">Join the list</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr__grid">
+    <div><p class="brand brand--light">FlowFormer<span>by flowhouse.</span></p><p class="ftr__s">Rehoboth Beach, Delaware</p></div>
+    <nav aria-label="Footer"><a href="#machine">The machine</a><a href="#customize">Customize</a><a href="#studios">For studios</a><a href="#faq">FAQ</a></nav>
+    <nav aria-label="Flowhouse"><a href="https://flowhouserb.com" target="_blank" rel="noopener">flowhouserb.com</a><a href="https://flowhouseeducation.com" target="_blank" rel="noopener">flowhouseeducation.com</a></nav>
+  </div>
+  <p class="wrap ftr__fine">© 2026 Flowhouse</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
